@@ -1,0 +1,16 @@
+F:\5th semester\PharmacyManagementSystem\PharmacyManagementSystem\bin\Debug\PharmacyManagementSystem.exe.config
+F:\5th semester\PharmacyManagementSystem\PharmacyManagementSystem\bin\Debug\PharmacyManagementSystem.exe
+F:\5th semester\PharmacyManagementSystem\PharmacyManagementSystem\bin\Debug\PharmacyManagementSystem.pdb
+F:\5th semester\PharmacyManagementSystem\PharmacyManagementSystem\bin\Debug\Guna.UI2 .dll
+F:\5th semester\PharmacyManagementSystem\PharmacyManagementSystem\obj\Debug\PharmacyManagementSystem.csproj.AssemblyReference.cache
+F:\5th semester\PharmacyManagementSystem\PharmacyManagementSystem\obj\Debug\PharmacyManagementSystem.csproj.SuggestedBindingRedirects.cache
+F:\5th semester\PharmacyManagementSystem\PharmacyManagementSystem\obj\Debug\PharmacyManagementSystem.Admin.resources
+F:\5th semester\PharmacyManagementSystem\PharmacyManagementSystem\obj\Debug\PharmacyManagementSystem.Login.resources
+F:\5th semester\PharmacyManagementSystem\PharmacyManagementSystem\obj\Debug\PharmacyManagementSystem.Properties.Resources.resources
+F:\5th semester\PharmacyManagementSystem\PharmacyManagementSystem\obj\Debug\PharmacyManagementSystem.csproj.GenerateResource.cache
+F:\5th semester\PharmacyManagementSystem\PharmacyManagementSystem\obj\Debug\PharmacyManagementSystem.csproj.CoreCompileInputs.cache
+F:\5th semester\PharmacyManagementSystem\PharmacyManagementSystem\obj\Debug\PharmacyManagementSystem.csproj.CopyComplete
+F:\5th semester\PharmacyManagementSystem\PharmacyManagementSystem\obj\Debug\PharmacyManagementSystem.exe
+F:\5th semester\PharmacyManagementSystem\PharmacyManagementSystem\obj\Debug\PharmacyManagementSystem.pdb
+F:\5th semester\PharmacyManagementSystem\PharmacyManagementSystem\obj\Debug\PharmacyManagementSystem.UC_AddUser.resources
+F:\5th semester\PharmacyManagementSystem\PharmacyManagementSystem\obj\Debug\PharmacyManagementSystem.UC_AddEmployee.resources
